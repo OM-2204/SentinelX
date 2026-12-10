@@ -1,0 +1,13 @@
+# Secrets: never upload these
+.streamlit/secrets.toml
+.env
+
+# Local database
+*.db
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
